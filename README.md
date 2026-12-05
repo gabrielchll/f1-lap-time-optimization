@@ -24,9 +24,8 @@ Predicted lap times vs. **2026 pole position laps**, with **the same car paramet
 | Sepang | 1:35.130 | 1:30.966 | −4.164 | −4.38 | 24.3 |
 | Austin | 1:34.035 | 1:32.827 | −1.208 | −1.28 | 15.3 |
 | Mexico City | 1:16.514 | 1:15.113 | −1.401 | −1.83 | 13.8 |
-| *Yas Marina* | *pending (GP not yet held)* | *1:38.991* | – | – | *6.8* |
 
-**Mean absolute error: 1.55 s (1.9 %)** over the 12 completed dry circuits, with a mean signed error of **+0.18 s** (virtually no systematic bias) and an **average solve time of 8.5 s** (wall-clock) across all 13 circuits. Excluded from the comparison: **Melbourne** and **Catalunya** (the TUMFTM database uses outdated pre-2022/2023 chicane layouts), **São Paulo** (wet qualifying session), and **Yas Marina** (pre-race prediction).
+**Mean absolute error: 1.55 s (1.9 %)** over the 12 completed dry circuits, with a mean signed error of **+0.18 s** (virtually no systematic bias) and an **average solve time of 8.5 s** (wall-clock) across all 13 circuits. Excluded from the comparison: **Melbourne**, **Yas Marina** and **Catalunya** (the TUMFTM database uses outdated pre-2022/2023 chicane layouts), **São Paulo** (wet qualifying session).
 
 ### Sources of error
 
